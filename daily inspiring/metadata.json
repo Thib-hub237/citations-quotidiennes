@@ -1,0 +1,6 @@
+{
+  "name": "Daily Inspiring Quotes",
+  "description": "Sends beautiful custom inspirational quotes grounded on web wisdom with custom AI-generated images daily to active subscribers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
